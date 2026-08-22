@@ -1,5 +1,6 @@
 import { ArrowDown, Download } from 'lucide-react'
 import { FaGithub } from 'react-icons/fa'
+import profileImage from '../assets/profile.jpg'
 
 function Hero() {
   return (
@@ -63,34 +64,73 @@ function Hero() {
 
         </div>
 
-        <div className="hero-terminal">
+        <div className="hero-visual">
 
-          <div className="terminal-header">
-            <div className="terminal-dots">
-              <span></span>
-              <span></span>
-              <span></span>
+          <div className="profile-card">
+
+            <img
+              src={profileImage}
+              alt="Muhammad Umer Akhtar"
+              className="profile-image"
+            />
+
+            <div className="profile-info">
+              <strong>Muhammad Umer Akhtar</strong>
+              <span>IT Support Specialist</span>
             </div>
 
-            <span>umer@portfolio:~</span>
           </div>
 
-          <div className="terminal-body">
-            <p><span className="terminal-green">$</span> whoami</p>
-            <p className="terminal-output">Muhammad Umer Akhtar</p>
+          <div className="hero-terminal">
 
-            <p><span className="terminal-green">$</span> role</p>
-            <p className="terminal-output">IT Support Specialist</p>
+            <div className="terminal-header">
 
-            <p><span className="terminal-green">$</span> skills</p>
-            <p className="terminal-output">
-              Windows · Linux · PowerShell · Python
-            </p>
+              <div className="terminal-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
 
-            <p><span className="terminal-green">$</span> status</p>
-            <p className="terminal-output">
-              Ready to troubleshoot<span className="cursor">_</span>
-            </p>
+              <span>umer@portfolio:~</span>
+
+            </div>
+
+            <div className="terminal-body">
+
+              <p>
+                <span className="terminal-green">$</span> whoami
+              </p>
+
+              <p className="terminal-output">
+                Muhammad Umer Akhtar
+              </p>
+
+              <p>
+                <span className="terminal-green">$</span> role
+              </p>
+
+              <p className="terminal-output">
+                IT Support Specialist
+              </p>
+
+              <p>
+                <span className="terminal-green">$</span> skills
+              </p>
+
+              <p className="terminal-output">
+                Windows · Linux · PowerShell · Python
+              </p>
+
+              <p>
+                <span className="terminal-green">$</span> status
+              </p>
+
+              <p className="terminal-output">
+                Ready to troubleshoot<span className="cursor">_</span>
+              </p>
+
+            </div>
+
           </div>
 
         </div>
